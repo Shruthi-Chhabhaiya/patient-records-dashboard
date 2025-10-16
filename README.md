@@ -68,3 +68,21 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+## Features Implemented
+
+✅ Landing page with navigation
+✅ Patient listing with card layout
+✅ Search functionality
+✅ Patient details modal
+✅ Add new patient form
+✅ Responsive design
+✅ Loading and error states
+✅ State management with React Hooks
+
+## Technologies Used
+
+- React 18
+- React Router DOM
+- CSS3
+- JavaScript ES6+

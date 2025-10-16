@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "Rajesh Kumar",
+    "age": 45,
+    "contact": "+91 98765 43210",
+    "gender": "Male",
+    "bloodGroup": "O+",
+    "address": "123 MG Road, Bangalore",
+    "diagnosis": "Hypertension",
+    "lastVisit": "2025-10-10"
+  },
+  {
+    "id": 2,
+    "name": "Priya Sharma",
+    "age": 32,
+    "contact": "+91 98234 56789",
+    "gender": "Female",
+    "bloodGroup": "A+",
+    "address": "45 Park Street, Kolkata",
+    "diagnosis": "Diabetes Type 2",
+    "lastVisit": "2025-10-12"
+  },
+  {
+    "id": 3,
+    "name": "Amit Patel",
+    "age": 28,
+    "contact": "+91 97654 32108",
+    "gender": "Male",
+    "bloodGroup": "B+",
+    "address": "78 Ring Road, Ahmedabad",
+    "diagnosis": "Asthma",
+    "lastVisit": "2025-10-08"
+  },
+  {
+    "id": 4,
+    "name": "Sneha Reddy",
+    "age": 55,
+    "contact": "+91 96543 21087",
+    "gender": "Female",
+    "bloodGroup": "AB+",
+    "address": "90 Banjara Hills, Hyderabad",
+    "diagnosis": "Arthritis",
+    "lastVisit": "2025-10-15"
+  },
+  {
+    "id": 5,
+    "name": "Vikram Singh",
+    "age": 38,
+    "contact": "+91 95432 10987",
+    "gender": "Male",
+    "bloodGroup": "O-",
+    "address": "12 Civil Lines, Delhi",
+    "diagnosis": "Migraine",
+    "lastVisit": "2025-10-11"
+  },
+  {
+    "id": 6,
+    "name": "Ananya Iyer",
+    "age": 24,
+    "contact": "+91 94321 09876",
+    "gender": "Female",
+    "bloodGroup": "A-",
+    "address": "67 Mount Road, Chennai",
+    "diagnosis": "Thyroid Disorder",
+    "lastVisit": "2025-10-09"
+  },
+  {
+    "id": 7,
+    "name": "Karthik Menon",
+    "age": 41,
+    "contact": "+91 93210 98765",
+    "gender": "Male",
+    "bloodGroup": "B-",
+    "address": "34 Marine Drive, Kochi",
+    "diagnosis": "Back Pain",
+    "lastVisit": "2025-10-13"
+  },
+  {
+    "id": 8,
+    "name": "Meera Joshi",
+    "age": 50,
+    "contact": "+91 92109 87654",
+    "gender": "Female",
+    "bloodGroup": "AB-",
+    "address": "56 FC Road, Pune",
+    "diagnosis": "Cholesterol",
+    "lastVisit": "2025-10-14"
+  }
+]

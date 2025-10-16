@@ -1,0 +1,88 @@
+.patient-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  border: 1px solid #e2e8f0;
+}
+
+.patient-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.patient-avatar {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.patient-info {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.patient-name {
+  font-size: 1.3rem;
+  margin: 0 0 0.8rem 0;
+  color: #2d3748;
+  font-weight: 600;
+}
+
+.patient-detail {
+  margin: 0.4rem 0;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+.detail-label {
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.view-details-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.view-details-btn:hover {
+  background: linear-gradient(135deg, #5a67d8 0%, #6b46a0 100%);
+  transform: scale(1.02);
+}
+
+@media (max-width: 480px) {
+  .patient-card {
+    padding: 1.2rem;
+  }
+  
+  .patient-avatar {
+    width: 60px;
+    height: 60px;
+    font-size: 1.7rem;
+  }
+  
+  .patient-name {
+    font-size: 1.1rem;
+  }
+}
